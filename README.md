@@ -9,3 +9,5 @@ visualizing AMRFinderPlus results, including:
 - Publication-grade comparative visualizations
 
 ## Repository Structure
+Author
+Hammad Khalid
