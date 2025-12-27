@@ -1,0 +1,10 @@
+# Ignore raw input data
+input_files/*
+
+# Ignore analysis outputs
+results/*
+
+# Ignore OS / editor junk
+.DS_Store
+__pycache__/
+*.pyc
